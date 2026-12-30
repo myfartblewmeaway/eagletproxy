@@ -1,1 +1,0 @@
-importScripts("/uv/uv.bundle.js","/uv/uv.config.js"),importScripts(__uv$config.sw);const uv=new UVServiceWorker;self.addEventListener("fetch",e=>{e.respondWith(uv.route(e)?uv.fetch(e):fetch(e.request))});
