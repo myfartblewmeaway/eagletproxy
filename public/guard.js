@@ -1,1 +1,0 @@
-"use strict";addEventListener("contextmenu",e=>{e.target.closest("input")||e.preventDefault()},!0),addEventListener("keydown",e=>{const t=e.code.replace("Key",""),n=(e.ctrlKey&&e.shiftKey||e.metaKey&&e.altKey)&&["I","J","C"].includes(t),a=(e.ctrlKey||e.metaKey)&&["U","S"].includes(t);("F12"===e.code||n||a)&&(e.preventDefault(),e.stopPropagation())},!0);
