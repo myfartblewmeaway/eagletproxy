@@ -23,3 +23,4 @@ server.on("upgrade", (req, socket, head) => {
 });
 const port = process.env.PORT || 8080;
 server.listen(port, () => console.log(`Eaglet running at http://localhost:${port}`));
+export default server;
